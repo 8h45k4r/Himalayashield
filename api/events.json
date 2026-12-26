@@ -1,0 +1,38 @@
+{
+ "generated": "2026-12-26T13:20:46Z",
+ "disclaimer": "This is a workbench, not a warning system. Nothing in this data can warn anyone of anything. Figures marked unverified are press-derived and presumed wrong in detail; null means deliberately not guessed.",
+ "status": "catalog-automated",
+ "source": "USGS FDSN automated catalog",
+ "events": [
+  {
+   "time": "2026-11-11T23:00:22Z",
+   "mag": 4.6,
+   "depth_km": 10.0,
+   "place": "81 km NW of Mangan, India"
+  },
+  {
+   "time": "2026-11-18T04:51:10Z",
+   "mag": 4.6,
+   "depth_km": 10.0,
+   "place": "3 km WSW of P\u012bpalkoti, India"
+  },
+  {
+   "time": "2026-11-24T01:32:41Z",
+   "mag": 5.3,
+   "depth_km": 10.0,
+   "place": "69 km WNW of Mangan, India"
+  },
+  {
+   "time": "2026-12-10T08:04:35Z",
+   "mag": 4.3,
+   "depth_km": 10.0,
+   "place": "9 km NNE of Dh\u0101rchula, India"
+  },
+  {
+   "time": "2026-12-18T14:20:33Z",
+   "mag": 4.5,
+   "depth_km": 10.0,
+   "place": "11 km SW of Ha, Bhutan"
+  }
+ ]
+}
